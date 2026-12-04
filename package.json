@@ -4,7 +4,7 @@
   "description": "IoT-Based Automated Attendance Monitoring System - Bulacnin Integrated National High School",
   "main": "Attendance System/server.js",
   "scripts": {
-    "start": "node server.js"",
+    "start": "node server.js",
     "dev": "node --watch \"Attendance System/server.js\"",
     "test": "node --test \"Attendance System/server/tests/schedule-validation.test.js\" \"Attendance System/server/tests/schedule-controller.test.js\" \"Attendance System/server/tests/section-controller.test.js\" \"Attendance System/server/tests/camera-flash.test.js\" \"Attendance System/server/tests/mfa.test.js\" \"Attendance System/server/tests/auth-login.test.js\" \"Attendance System/server/tests/activity-log-auth.test.js\"",
     "test:mfa": "node --test \"Attendance System/server/tests/mfa.test.js\"",
